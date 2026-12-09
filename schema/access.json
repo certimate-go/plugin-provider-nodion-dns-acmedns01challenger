@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "nodion-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "apiToken",
+        "valueType": "secret",
+        "labelKey": "plugin.nodion-dns.access.apiToken",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}

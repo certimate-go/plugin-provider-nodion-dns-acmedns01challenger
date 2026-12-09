@@ -1,0 +1,6 @@
+{
+  "plugin.nodion-dns.name": "Nodion",
+  "plugin.nodion-dns.description": "通过 Nodion 完成 ACME DNS-01 验证。",
+  "plugin.nodion-dns.access.apiToken": "API 令牌",
+  "plugin.nodion-dns.config.httpTimeout": "HTTP 超时"
+}

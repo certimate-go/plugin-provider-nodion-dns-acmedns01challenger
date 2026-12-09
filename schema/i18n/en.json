@@ -1,0 +1,6 @@
+{
+  "plugin.nodion-dns.name": "Nodion",
+  "plugin.nodion-dns.description": "ACME DNS-01 via Nodion.",
+  "plugin.nodion-dns.access.apiToken": "The API token",
+  "plugin.nodion-dns.config.httpTimeout": "API request timeout in seconds"
+}
